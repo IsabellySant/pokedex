@@ -45,8 +45,7 @@ function salvarFavoritos() { localStorage.setItem('favoritos', JSON.stringify(fa
 function salvarNotas() { localStorage.setItem('notasPokemons', JSON.stringify(notasPokemons)); }
 
 // ===== Configuração das abas =====
-// Para criar uma aba nova, basta adicionar uma linha aqui e adicionar o botao no html
-// Abas com "url" carregam uma lista da API na primeira vez que são abertas.
+
 const abas = {
   pokemon: {
     botao: document.getElementById('abaPokemon'),
